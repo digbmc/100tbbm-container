@@ -11,4 +11,11 @@ data from the ["100 Thousand Billion Bryn Mawrs" web app](https://github.com/dig
 - [x] write js function to randomly pick answer for each category
 - [x] Make liquid variable to swap out answers
 - [x] add data to javascript file
-- [ ] create json based on board file
+- [x] Remove external links to google sheets and create full-curriculum page
+- [x] Production updated 12/9/26
+
+
+### Nice to do
+- [ ] Clean up functionality for layouts and headers
+- [ ] Remove references to RC site
+- [ ] Create json and md based on board file
