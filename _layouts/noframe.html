@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+{% include head.html %}
+<body>
+    <main>
+        <header>
+            <h1 class="title">
+                <span class="title-span-1">100 Thousand</span>
+                <span class="title-span-2">Billion</span>
+                <span class="title-span-3">Bryn Mawrs</span>
+            </h1>
+            <div class="box description">
+                <p>Inspired by Raymond Queneau's 1961 project, <em>100 Thousand Billion Poems</em>, this project uses creative constraints to generate 100 Thousand Billion possible undergraduate curricula for Bryn Mawr College.</p>
+                <button id="main-button" onclick="makeCurric(curriculum)">Show me one possible Bryn Mawr</button>
+                <p id="demo"></p>
+            </div>
+        </header>
+        <div id="main-content">
+            <div>
+                <div>
+                    <h4>At this Bryn Mawr...</h4>
+                    <ul id="iterations"><li></li></ul>
+                </div>
+
+            </div>
+        </div>
+        {% include footer.html %}
+    </main>
+</body>
+</html>
+
+<script>
+    // JavaScript for curruculum
+    //coreData = loadJSON();
+    curriculum = {{ page.data }};
+    makeCurric(curriculum);
+    
+    // // JavaScript for the Main Button
+
+    // var button = document.getElementById("main-button");
+    // var loader = document.getElementById("loader-container");
+    // var iframe = document.getElementById("main-iframe");
+    // var iframeContainer = document.getElementById("iframe-container");
+
+    // function loading(){
+    //     // hide the iframe
+    //     iframeContainer.classList.add("hidden");
+    //     // show the loader
+    //     loader.classList.remove("hidden");
+    //     // reload the iframe by "changing" src
+    //     iframe.src = iframe.src;
+    //     console.log("Loading...");
+    // }
+
+    // function reveal(){
+    //     // hide the loader
+    //     loader.classList.add("hidden");
+    //     // show the iframe
+    //     iframeContainer.classList.remove("hidden");
+    //     console.log("Done loading!");
+    // }
+</script>
