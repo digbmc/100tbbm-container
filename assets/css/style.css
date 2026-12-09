@@ -40,6 +40,15 @@ li {
     margin-bottom: 10px;
 } 
 
+#iterations li {
+    list-style: none;
+    /* padding: 0; */
+}
+
+ul#iterations {
+    padding: 0;
+}
+
 .title {
     display:flex;
     flex-direction: column;
